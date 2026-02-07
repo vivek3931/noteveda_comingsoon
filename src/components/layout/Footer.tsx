@@ -1,4 +1,6 @@
 import Image from 'next/image';
+import Link from 'next/link';
+
 export function Footer() {
     return (
         <footer className="py-12 border-t border-gray-100 bg-white">
@@ -15,13 +17,13 @@ export function Footer() {
                 </div>
 
                 <div className="flex gap-8 text-sm text-gray-500">
-                    <a href="#" className="hover:text-black transition-colors">Contact</a>
-                    <a href="#" className="hover:text-black transition-colors">Privacy</a>
-                    <a href="#" className="hover:text-black transition-colors">Terms</a>
+                    <Link href="/about" className="hover:text-black transition-colors">About</Link>
+                    <Link href="/privacy" className="hover:text-black transition-colors">Privacy</Link>
+                    <Link href="/terms" className="hover:text-black transition-colors">Terms</Link>
                 </div>
 
                 <div className="text-sm text-gray-400">
-                    &copy; {new Date().getFullYear()} Noteveda.
+                    &copy; 2026 Noteveda.
                 </div>
             </div>
         </footer>
